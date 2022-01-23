@@ -11,14 +11,9 @@ Windows - macOS - Linux
 
 You can install the Firebase CLI for Windows using one of the following options:  
 
-| Plugin | README |
-| ------ | ------ |
-| Dropbox | [plugins/dropbox/README.md][PlDb] |
-| GitHub | [plugins/github/README.md][PlGh] |
-| Google Drive | [plugins/googledrive/README.md][PlGd] |
-| OneDrive | [plugins/onedrive/README.md][PlOd] |
-| Medium | [plugins/medium/README.md][PlMe] |
-| Google Analytics | [plugins/googleanalytics/README.md][PlGa] |
+| Option | Description | Recommended for... |
+| ------ | ------ |------ |
+| npm | Use npm (the Node Package Manager) to install the CLI and enable the globally available |
 
 
 
