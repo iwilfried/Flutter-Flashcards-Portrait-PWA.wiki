@@ -12,3 +12,5 @@ Run the following command:
 ```  
 firebase projects:list  
 ````
+The displayed list should be the same as the Firebase projects listed in the [Firebase console](https://console.firebase.google.com/u/0/).  
+
