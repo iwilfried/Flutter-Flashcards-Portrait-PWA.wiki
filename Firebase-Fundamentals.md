@@ -61,6 +61,20 @@ Install Firebase using npm:
 npm install firebase  
 ```  
 
+## Setting up a Firebase project and registering apps  
+
+PS C:\Users\User\Documents\Development\flutter\Project-App-GitHub\Flutter-Flashcards-Portrait-PWA\Flutter-Flashcards-Portrait-PWA.wiki> firebase
+Usage: firebase [options] [command]
+
+Options:
+  -V, --version                                               output the version number                                      
+  -h, --help                                                  output usage information
+
+**The project name**
+When you create a project, you provide a project name. This identifier is the internal-only name for a project in the Firebase console, the Google Cloud Console, and the Firebase CLI. The project name is not exposed in any publicly visible Firebase or Google Cloud product, service, or resource; it simply serves to help you more easily distinguish among multiple projects.
+
+> **Note:** The project number and the project ID are the truly unique identifiers for a project across all of Firebase and Google Cloud.
+You can edit a project name at any time in the settings Project settings of the Firebase console. The project name is displayed in the top pane.  
 
 
 
