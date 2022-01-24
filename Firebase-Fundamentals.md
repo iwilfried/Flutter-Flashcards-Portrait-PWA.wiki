@@ -1,6 +1,6 @@
 ## Get started with Firebase  
 ### Add Firebase to an app  
-**Web**  
+> **Web**  
 
 Follow this guide to use the Firebase JavaScript SDK in your web app **or as a client for end-user access**, for example, in a Node.js desktop or IoT application.  
 
