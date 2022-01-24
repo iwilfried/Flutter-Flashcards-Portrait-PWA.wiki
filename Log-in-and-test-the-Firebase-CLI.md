@@ -67,6 +67,9 @@ You can [configure most Firebase Hosting options](https://firebase.google.com/do
 
 > **Note:** If you run firebase init again for any Firebase service, the command will overwrite the corresponding section of the firebase.json file back to the default configuration for that service.  
 
-The following is an example firebase.json file with default settings if you select Firebase Hosting, Cloud Firestore, and Cloud Functions for Firebase during initialization.  
+The following is an example `firebase.json` file with default settings if you select Firebase Hosting, Cloud Firestore, and Cloud Functions for Firebase during initialization.  
 
-![](https://res.cloudinary.com/iicamp/image/upload/v1643039005/code_syeudo.png)
+![](https://res.cloudinary.com/iicamp/image/upload/v1643039005/code_syeudo.png)  
+
+## Deploy to a Firebase project  
+
