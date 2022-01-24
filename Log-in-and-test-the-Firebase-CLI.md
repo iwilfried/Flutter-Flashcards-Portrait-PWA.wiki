@@ -33,3 +33,8 @@ Many common tasks performed using the CLI, such as deploying to a Firebase proje
 
 To initialize a new Firebase project, run the following command from within your app's directory:  
 
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```  
+
