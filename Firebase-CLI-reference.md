@@ -16,6 +16,17 @@ You can install the Firebase CLI for Windows using the following option:
 | npm | Use npm (the Node Package Manager) to install the CLI and enable the globally available | Developers using [Node.js](https://nodejs.org/en/) |
 
 
+1. Install Node.js using nvm-windows (the Node Version Manager). Installing Node.js automatically installs the npm command tools.
+
+
+2. Install the Firebase CLI via npm by running the following command:  
+
+```  
+npm install -g firebase-tools  
+```  
+
+
+
 
 
 
