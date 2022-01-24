@@ -63,6 +63,30 @@ The [firebase init](https://firebase.google.com/docs/cli#initialize_a_firebase_p
 
 The `firebase.json` file is required to [deploy assets with the Firebase CLI](https://firebase.google.com/docs/cli#deployment) because it specifies which files and settings from your project directory are deployed to your Firebase project. Since some settings can be defined in either your project directory or the Firebase console, make sure that you resolve any potential [deployment conflicts](https://firebase.google.com/docs/cli#deployment_conflicts).
 
-You can [configure most Firebase Hosting options](https://firebase.google.com/docs/hosting/full-config) directly in the firebase.json file. However, for other [Firebase services that can be deployed with the Firebase CLI](https://firebase.google.com/docs/cli#deployment), the `firebase init` command creates specific files where you can define settings for those services, such as an `index.js` file for Cloud Functions. You can also set up [predeploy or postdeploy hooks](https://firebase.google.com/docs/cli#hooks) in the `firebase.json` file.
+You can [configure most Firebase Hosting options](https://firebase.google.com/docs/hosting/full-config) directly in the firebase.json file. However, for other [Firebase services that can be deployed with the Firebase CLI](https://firebase.google.com/docs/cli#deployment), the `firebase init` command creates specific files where you can define settings for those services, such as an `index.js` file for Cloud Functions. You can also set up [predeploy or postdeploy hooks](https://firebase.google.com/docs/cli#hooks) in the `firebase.json` file.  
+
+> **Note:** If you run firebase init again for any Firebase service, the command will overwrite the corresponding section of the firebase.json file back to the default configuration for that service.  
+
+The following is an example firebase.json file with default settings if you select Firebase Hosting, Cloud Firestore, and Cloud Functions for Firebase during initialization.  
+
+`{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": {
+    "predeploy": [
+      "npm --prefix \"$RESOURCE_DIR\" run lint"
+    ]
+  }
+}`
  
 
