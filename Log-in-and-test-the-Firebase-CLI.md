@@ -43,13 +43,14 @@ firebase init
 The `firebase init` command steps you through setting up your project directory and some Firebase products. During project initialization, the Firebase CLI asks you to complete the following tasks:
 
 - Select desired Firebase products to set up in your Firebase project.  
-This step prompts you to set configurations for specific files for the selected products. For more details on these configurations, refer to the specific product's documentation (for example, Hosting). Note that you can always run firebase init later to set up more Firebase products.
 
-Select a default Firebase project.
+This step prompts you to set configurations for specific files for the selected products. For more details on these configurations, refer to the specific product's documentation (for example, [Hosting](https://firebase.google.com/docs/hosting/quickstart#initialize). Note that you can always run `firebase init` later to set up more Firebase products.
 
-This step associates the current project directory with a Firebase project so that project-specific commands (like firebase deploy) run against the appropriate Firebase project.
+- Select a default Firebase project.
 
-It's also possible to associate multiple Firebase projects (such as a staging project and a production project) with the same project directory.
+This step associates the current project directory with a Firebase project so that project-specific commands (like `firebase deploy`) run against the appropriate Firebase project.
+
+It's also possible to [associate multiple Firebase projects](https://firebase.google.com/docs/cli#project_aliases) (such as a staging project and a production project) with the same project directory.
 
 At the end of initialization, Firebase automatically creates the following two files at the root of your local app directory:
 
