@@ -69,24 +69,4 @@ You can [configure most Firebase Hosting options](https://firebase.google.com/do
 
 The following is an example firebase.json file with default settings if you select Firebase Hosting, Cloud Firestore, and Cloud Functions for Firebase during initialization.  
 
-`{
-  "hosting": {
-    "public": "public",
-    "ignore": [
-      "firebase.json",
-      "**/.*",
-      "**/node_modules/**"
-    ]
-  },
-  "firestore": {
-    "rules": "firestore.rules",
-    "indexes": "firestore.indexes.json"
-  },
-  "functions": {
-    "predeploy": [
-      "npm --prefix \"$RESOURCE_DIR\" run lint"
-    ]
-  }
-}`
- 
-
+![](https://res.cloudinary.com/iicamp/image/upload/v1643039005/code_syeudo.png)
