@@ -40,10 +40,9 @@ firebase init
 >**Note:** The firebase init command does not create a new directory. If you're starting a new app, you must first make a directory, then run firebase init from within that directory.
  
 
-The firebase init command steps you through setting up your project directory and some Firebase products. During project initialization, the Firebase CLI asks you to complete the following tasks:
+The `firebase init` command steps you through setting up your project directory and some Firebase products. During project initialization, the Firebase CLI asks you to complete the following tasks:
 
-Select desired Firebase products to set up in your Firebase project.
-
+- Select desired Firebase products to set up in your Firebase project.  
 This step prompts you to set configurations for specific files for the selected products. For more details on these configurations, refer to the specific product's documentation (for example, Hosting). Note that you can always run firebase init later to set up more Firebase products.
 
 Select a default Firebase project.
