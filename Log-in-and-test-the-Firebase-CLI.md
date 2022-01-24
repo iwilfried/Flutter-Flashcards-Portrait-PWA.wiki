@@ -54,8 +54,8 @@ It's also possible to [associate multiple Firebase projects](https://firebase.go
 
 At the end of initialization, Firebase automatically creates the following two files at the root of your local app directory:
 
-A firebase.json configuration file that lists your project configuration.
+- A [firebase.json](https://firebase.google.com/docs/cli#the_firebasejson_file) configuration file that lists your project configuration.
 
-A .firebaserc file that stores your project aliases.
+- A `.firebaserc` file that stores your project aliases.
  
 
