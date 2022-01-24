@@ -29,7 +29,7 @@ npm install -g firebase-tools
 
 ## Initialize a Firebase project  
 
-Many common tasks performed using the CLI, such as deploying to a Firebase project, require a **project directory**. You establish a project directory using the <mark>firebase init</mark> command. A project directory is usually the same directory as your source control root, and after running firebase init, the directory contains a firebase.json configuration file.  
+Many common tasks performed using the CLI, such as deploying to a Firebase project, require a **project directory**. You establish a project directory using the <span style="background-color: #FFFF00">firebase init</span> command. A project directory is usually the same directory as your source control root, and after running firebase init, the directory contains a firebase.json configuration file.  
 
 To initialize a new Firebase project, run the following command from within your app's directory:  
 
