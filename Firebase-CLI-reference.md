@@ -21,12 +21,16 @@ You can install the Firebase CLI for Windows using the following option:
 2. Install the Firebase CLI via npm by running the following command:  
 ```  
 npm install -g firebase-tools  
-```  
-&nbsp;   
+```     
 This command enables the globally available firebase command.  
 
-3. Continue to log in and test the CLI.  
+3. Continue to [login and test the CLI](https://firebase.google.com/docs/cli#sign-in-test-cli).  
 
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
 &nbsp;
 
 
