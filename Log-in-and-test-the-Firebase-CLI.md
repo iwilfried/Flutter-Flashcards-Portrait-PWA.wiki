@@ -5,3 +5,10 @@ After installing the CLI, you must authenticate. Then you can confirm authentica
 ```  
 firebase login  
 ```  
+This command connects your local machine to Firebase and grants you access to your Firebase projects.  
+
+2. Test that the CLI is properly installed and accessing your account by listing your Firebase projects.  
+Run the following command:  
+```  
+firebase projects:list  
+````
