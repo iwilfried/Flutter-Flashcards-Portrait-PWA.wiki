@@ -56,6 +56,13 @@ At the end of initialization, Firebase automatically creates the following two f
 
 - A [firebase.json](https://firebase.google.com/docs/cli#the_firebasejson_file) configuration file that lists your project configuration.
 
-- A `.firebaserc` file that stores your project aliases.
+- A `.firebaserc` file that stores your project [aliases](https://firebase.google.com/docs/cli#project_aliases).  
+
+### The firebase.json file
+The [firebase init](https://firebase.google.com/docs/cli#initialize_a_firebase_project) command creates a `firebase.json` configuration file in the root of your project directory.
+
+The `firebase.json` file is required to [deploy assets with the Firebase CLI](https://firebase.google.com/docs/cli#deployment) because it specifies which files and settings from your project directory are deployed to your Firebase project. Since some settings can be defined in either your project directory or the Firebase console, make sure that you resolve any potential [deployment conflicts](https://firebase.google.com/docs/cli#deployment_conflicts).
+
+You can configure most Firebase Hosting options directly in the firebase.json file. However, for other Firebase services that can be deployed with the Firebase CLI, the firebase init command creates specific files where you can define settings for those services, such as an index.js file for Cloud Functions. You can also set up predeploy or postdeploy hooks in the firebase.json file.
  
 
