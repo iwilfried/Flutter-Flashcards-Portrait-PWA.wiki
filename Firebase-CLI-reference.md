@@ -1,4 +1,5 @@
-The Firebase CLI ([GitHub](https://github.com/firebase/firebase-tools)) provides a variety of tools for managing, viewing, and deploying to Firebase projects.  </br>
+The Firebase CLI ([GitHub](https://github.com/firebase/firebase-tools)) provides a variety of tools for managing, viewing, and deploying to Firebase projects.  
+
 **Before using the Firebase CLI**, [set up a Firebase project](https://firebase.google.com/docs/guides).  
 
 ## Set up or update the CLI  
