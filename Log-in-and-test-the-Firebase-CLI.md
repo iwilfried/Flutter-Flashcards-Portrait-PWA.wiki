@@ -37,7 +37,7 @@ To initialize a new Firebase project, run the following command from within your
 firebase init  
 ```   
 
->Note: The firebase init command does not create a new directory. If you're starting a new app, you must first make a directory, then run firebase init from within that directory.
+>**Note:** The firebase init command does not create a new directory. If you're starting a new app, you must first make a directory, then run firebase init from within that directory.
  
 
 The firebase init command steps you through setting up your project directory and some Firebase products. During project initialization, the Firebase CLI asks you to complete the following tasks:
