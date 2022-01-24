@@ -14,3 +14,14 @@ firebase projects:list
 ````
 The displayed list should be the same as the Firebase projects listed in the [Firebase console](https://console.firebase.google.com/u/0/).  
 
+## Update to the latest CLI version  
+Generally, you want to use the most up-to-date Firebase CLI version.  
+
+> In many cases, new features and bug fixes are available only with the latest version of the Firebase CLI. It's a good practice to frequently update the > CLI to its latest version.  
+
+How you update the CLI version depends on your operating system and how you installed the CLI. 
+**Windows**  
+
+```  
+npm install -g firebase-tools  
+```  
