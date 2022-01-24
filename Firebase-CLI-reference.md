@@ -9,11 +9,11 @@ Windows - macOS - Linux
 
 **Windows**  
 
-You can install the Firebase CLI for Windows using one of the following options:  
+You can install the Firebase CLI for Windows using the following option:  
 
 | Option | Description | Recommended for... |
 | ------ | ------ |------ |
-| npm | Use npm (the Node Package Manager) to install the CLI and enable the globally available |
+| npm | Use npm (the Node Package Manager) to install the CLI and enable the globally available | Developers using Node.js |
 
 
 
