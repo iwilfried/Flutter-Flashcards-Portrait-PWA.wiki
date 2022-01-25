@@ -24,14 +24,26 @@ Firebase Hosting gives you a fast, secure, and reliable way to host your app's s
 
 Our production-grade hosting is backed by a global content delivery network (CDN). Hosting serves your content over SSL, by default, and can be used with your own custom domain or on your project's subdomains at no cost on web.app and firebaseapp.com.  
 
-**Before you begin** to set up Firebase Hosting, you need to create a `Firebase project.`
+**Before you begin** to set up `Firebase Hosting`, you need to create a [Firebase project](https://firebase.google.com/docs/web/setup).  
 
-**Step 1: Install the Firebase CLI**
-Visit the Firebase CLI documentation to learn how to install the CLI or update to its latest version.
+In the [Firebase console](https://console.firebase.google.com/), click **Add project**.
 
-**Step 2: Initialize your project**
-To connect your local project files to your Firebase project, run the following command from the root of your local project directory:
+To create a new project, enter the desired project name.
+
+> Firebase generates a unique ID for your Firebase project based upon the name you give it. If you want to edit this project ID, you must do it now as it cannot be altered after Firebase provisions resources for your project. Visit [Understand Firebase Projects](https://firebase.google.com/docs/projects/learn-more) to learn about how Firebase uses the project ID.  
+
+If prompted, review and accept the `Firebase terms`.
+
+Click **Continue**
+
+Click **Create project**
+
+Firebase automatically provisions resources for your Firebase project. When the process completes, you'll be taken to the overview page for your Firebase project in the Firebase console.
+
+## Step 2: Install the SDK and initialize Firebase  
 
 ```
-firebase init hosting  
-```
+Install Firebase using npm:  
+```  
+
+
