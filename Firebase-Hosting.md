@@ -20,6 +20,8 @@ Firebase > Firebase Documentation > **Build** ... *Hosting*
 Firebase Hosting gives you a fast, secure, and reliable way to host your app's static assets (HTML, CSS, JavaScript, media files, etc.) as well as to serve dynamic content and host microservices.
 
 Our production-grade hosting is backed by a global content delivery network (CDN). Hosting serves your content over SSL, by default, and can be used with your own custom domain or on your project's subdomains at no cost on web.app and firebaseapp.com. 
+
+[Hosting](https://firebase.google.com/docs/hosting)
  
 ## Step 1: Create a Firebase project  
 
@@ -37,7 +39,10 @@ Click **Continue**
 
 Click **Create project**
 
-Firebase automatically provisions resources for your Firebase project. When the process completes, you'll be taken to the overview page for your Firebase project in the Firebase console.
+Firebase automatically provisions resources for your Firebase project. When the process completes, you'll be taken to the overview page for your Firebase project in the Firebase console.  
+
+[Hosting](https://firebase.google.com/docs/hosting)  
+
 
 ## Step 2: Install the SDK and initialize Firebase  
 
