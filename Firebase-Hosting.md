@@ -1,6 +1,6 @@
 Firebase Hosting provides fast and secure hosting for your web app, static and dynamic content, and microservices. 
 
-[](https://console.firebase.google.com/)  
+[Firebase Console](https://console.firebase.google.com/)  
 
 ![](https://res.cloudinary.com/iicamp/image/upload/v1643054072/Learn07_gmvok0.png) 
 
