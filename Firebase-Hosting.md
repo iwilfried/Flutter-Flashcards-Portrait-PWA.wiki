@@ -77,6 +77,11 @@ Install the Firebase CLI via npm by running the following command:
 ```
 npm install -g firebase-tools  
 ```  
+```  
+firebase init hosting  
+```  
+
+
 
 This command enables the globally available firebase command.
 
