@@ -2,7 +2,7 @@ Firebase Hosting provides fast and secure hosting for your web app, static and d
 
 [Firebase Console](https://console.firebase.google.com/)  
 
-![](https://res.cloudinary.com/iicamp/image/upload/v1643054072/Learn07_gmvok0.png) 
+![](https://res.cloudinary.com/iicamp/image/upload/v1643132470/Learn11_zcnuz5.png)
 
 ![](https://res.cloudinary.com/iicamp/image/upload/v1643053390/Learn06_bcrkmz.png)  
 
@@ -44,6 +44,8 @@ Firebase automatically provisions resources for your Firebase project. When the 
 
 ## Step 2: Install the SDK and initialize Firebase  
 
+**Windows**
+
 Install Firebase using npm:
 
 ```
@@ -51,4 +53,43 @@ npm install firebase
 ```  
 
 
+What is CLI firebase?
+The Firebase CLI is a utility used to administer Firebase projects and perform tasks such as Realtime Database management tasks from the command-line of a terminal or command-prompt window. The Firebase CLI is also the method by which Firebase Cloud Functions are deployed and managed.  
+
+Can you deploy a website using firebase hosting without using firebase CLI?
+A Gmail Account, which will be required to sign-in to firebase. Node JS, is required to install Firebase-CLI (command-line interface) which will deploy or website to the servers. You must be ready with a static website.26.11.2020  
+
+Is Firebase an SDK or API?
+Firebase is an app development platform that provides integrated tools to help you build, grow and monetize your apps. The Firebase SDK enables access to the Firebase services in an intuitive and idiomatic manner on several platforms.  
+
+https://firebase.google.com/docs/hosting/use-cases  
+
+To use npm (the Node Package Manager) to install the Firebase CLI, follow these steps:
+
+Install Node.js using nvm (the Node Version Manager).
+Installing Node.js automatically installs the npm command tools.
+
+Note: The Firebase CLI requires Node.js v10.13.0 or later. Some Firebase features might require specific versions of Node.js, so check each Firebase product's getting started page for any specific Node.js requirements.  
+
+Install the Firebase CLI via npm by running the following command:
+
+```
+npm install -g firebase-tools  
+```  
+
+This command enables the globally available firebase command.
+
+The firebase NPM package contains the Firebase SDK for client-side JavaScript, so that you can use Firebase inside your app.
+The firebase-tools NPM package contains the Firebase command-line interface, so that you can call commands like firebase deploy or use the Firebase emulator suite on your machine.
+The firebase-admin NPM package contains the Firebase SDK for Node.js on trusted environments (such as your development machine, a server you control, or Cloud Functions). This allows you to run Node.js scripts that access you Firebase project with administrative privileges.  
+
+
+## What can you do with Firebase Hosting?  
+
+### What is Firebase Hosting?  
+
+Host your single-page web apps, marketing websites, and static and dynamic assets
+
+````Benefit from Firebase Hosting's unique optimization for serving single-page web apps and static websites. Delivery of static assets (HTML, CSS, JavaScript, fonts, etc.) is powered by our SSD backend storage and a global CDN with edge locations across all major locations in the world. You can even cache your dynamic content on the global CDN. All sites hosted by Firebase also get an SSL certificate at no cost, so your content is always delivered securely.  
+```  
 
