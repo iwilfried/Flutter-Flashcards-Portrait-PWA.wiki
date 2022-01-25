@@ -12,11 +12,9 @@ Firebase Hosting provides fast and secure hosting for your web app, static and d
 
 ![](https://res.cloudinary.com/iicamp/image/upload/v1643120400/Learn08_ievbsc.png) 
 
-Firebase > Firebase Documentation > **Build**
+Firebase > Firebase Documentation > Build ... *Hosting*
 
 # Firebase Hosting
-
-Firebase Hosting provides fast and secure hosting for your web app, static and dynamic content, and microservices.
   
 Firebase Hosting is production-grade web content hosting for developers. With a single command, you can quickly deploy web apps and serve both static and dynamic content to a global CDN (content delivery network). You can also [pair Firebase Hosting with Cloud Functions or Cloud Run](https://firebase.google.com/docs/hosting/serverless-overview?authuser=1) to build and host microservices on Firebase.  
 
