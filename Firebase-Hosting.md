@@ -80,7 +80,7 @@ npm install -g firebase-tools
 ```  
 firebase init hosting  
 ```  
-
+![](https://res.cloudinary.com/iicamp/image/upload/v1643136152/Learn13_ijrp4a.png)
 
 
 This command enables the globally available firebase command.
