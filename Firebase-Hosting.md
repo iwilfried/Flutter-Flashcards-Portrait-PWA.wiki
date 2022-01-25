@@ -16,7 +16,7 @@ Firebase > Firebase Documentation > **Build** ... *Hosting*
 
 # Firebase Hosting
   
-Firebase Hosting is production-grade web content hosting for developers. With a single command, you can quickly deploy web apps and serve both static and dynamic content to a global CDN (content delivery network). You can also [pair Firebase Hosting with Cloud Functions or Cloud Run](https://firebase.google.com/docs/hosting/serverless-overview?authuser=1) to build and host microservices on Firebase.  
+[Firebase Hosting](https://firebase.google.com/docs/hosting) is production-grade web content hosting for developers. With a single command, you can quickly deploy web apps and serve both static and dynamic content to a global CDN (content delivery network). You can also [pair Firebase Hosting with Cloud Functions or Cloud Run](https://firebase.google.com/docs/hosting/serverless-overview?authuser=1) to build and host microservices on Firebase.  
 
 
 ## Get started with Firebase Hosting 
