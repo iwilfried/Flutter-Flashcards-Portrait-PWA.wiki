@@ -10,7 +10,7 @@ Firebase Hosting provides fast and secure hosting for your web app, static and d
 
 [View docs](https://firebase.google.com/docs?authuser=1)  
 
-![](https://res.cloudinary.com/iicamp/image/upload/v1643054072/Learn07_gmvok0.png) 
+![](https://res.cloudinary.com/iicamp/image/upload/v1643120400/Learn08_ievbsc.png) 
 
 Firebase > Firebase Documentation > Build
 
