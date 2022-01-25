@@ -24,8 +24,7 @@ Firebase Hosting gives you a fast, secure, and reliable way to host your app's s
 
 Our production-grade hosting is backed by a global content delivery network (CDN). Hosting serves your content over SSL, by default, and can be used with your own custom domain or on your project's subdomains at no cost on web.app and firebaseapp.com.  
 
-**Before you begin**
-Before you can set up Firebase Hosting, you need to create a Firebase project.
+**Before you begin** to set up Firebase Hosting, you need to create a `Firebase project.`
 
 **Step 1: Install the Firebase CLI**
 Visit the Firebase CLI documentation to learn how to install the CLI or update to its latest version.
