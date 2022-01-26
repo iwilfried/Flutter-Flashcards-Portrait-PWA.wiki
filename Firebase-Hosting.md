@@ -40,44 +40,36 @@ Click **Create project**
 
 Firebase automatically provisions resources for your Firebase project. When the process completes, you'll be taken to the overview page for your Firebase project in the Firebase console.  
 
-[Hosting](https://firebase.google.com/docs/hosting)  
-
 
 ## Step 2: Install the SDK and initialize Firebase  
 
 **Windows**
 
-Install Firebase using npm:
-
-```
-npm install firebase  
-```  
-
-> What is CLI firebase?
+> What is CLI firebase?  
 The Firebase CLI is a utility used to administer Firebase projects and perform tasks such as Realtime Database management tasks from the command-line of a terminal or command-prompt window. The Firebase CLI is also the method by which Firebase Cloud Functions are deployed and managed.  
 
-> Can you deploy a website using firebase hosting without using firebase CLI?
-A Gmail Account, which will be required to sign-in to firebase. Node JS, is required to install Firebase-CLI (command-line interface) which will deploy or website to the servers. You must be ready with a static website.26.11.2020  
+> Can you deploy a website using firebase hosting without using firebase CLI?  
+A Gmail Account will be required to sign-in to firebase. Node JS, is required to install Firebase-CLI (command-line interface) which will deploy or website to the servers. You must be ready with a static website.26.11.2020  
 
-> Is Firebase an SDK or API?
+> Is Firebase an SDK or API?  
 Firebase is an app development platform that provides integrated tools to help you build, grow and monetize your apps. The Firebase SDK enables access to the Firebase services in an intuitive and idiomatic manner on several platforms.  
 
-https://firebase.google.com/docs/hosting/use-cases  
-
-To use npm (the Node Package Manager) to install the Firebase CLI, follow these steps:
+[use-cases](https://firebase.google.com/docs/hosting/use-cases)  
+  
+You need npm (Node Package Manager) to install the Firebase CLI. Follow these steps:
 
 Install Node.js using nvm (the Node Version Manager).
 Installing Node.js automatically installs the npm command tools.
 
-Note: The Firebase CLI requires Node.js v10.13.0 or later. Some Firebase features might require specific versions of Node.js, so check each Firebase product's getting started page for any specific Node.js requirements.  
+Note: The Firebase CLI requires `Node.js v10.13.0 or later`.  
 
 Install the Firebase CLI via npm by running the following command:
 
 ```
-npm install -g firebase-tools  
+$ npm install -g firebase-tools  
 ```  
 ```  
-firebase init hosting  
+$ firebase init hosting  
 ```  
 ![](https://res.cloudinary.com/iicamp/image/upload/v1643136152/Learn13_ijrp4a.png)
 
