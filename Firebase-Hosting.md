@@ -36,13 +36,13 @@ Firebase automatically provisions resources for your Firebase project. When the 
 
 **Windows**
 
-> What is CLI firebase?  
+> **What is CLI firebase?**  
 The Firebase CLI is a utility used to administer Firebase projects and perform tasks such as Realtime Database management tasks from the command-line of a terminal or command-prompt window. The Firebase CLI is also the method by which Firebase Cloud Functions are deployed and managed.  
 
-> Can you deploy a website using firebase hosting without using firebase CLI?  
+> **Can you deploy a website using firebase hosting without using firebase CLI?**  
 A Gmail Account will be required to sign-in to firebase. Node JS, is required to install Firebase-CLI (command-line interface) which will deploy or website to the servers. You must be ready with a static website.26.11.2020  
 
-> Is Firebase an SDK or API?  
+> **Is Firebase an SDK or API?**  
 Firebase is an app development platform that provides integrated tools to help you build, grow and monetize your apps. The Firebase SDK enables access to the Firebase services in an intuitive and idiomatic manner on several platforms.  
 
 [Hosting Use-Cases](https://firebase.google.com/docs/hosting/use-cases)  
