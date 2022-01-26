@@ -8,13 +8,11 @@ Firebase > Firebase Documentation > **Build** ... *Hosting*
 
 # Firebase Hosting
   
-[Firebase Hosting](https://firebase.google.com/docs/hosting) is production-grade web content hosting for developers. With a single command, you can quickly deploy web apps and serve both static and dynamic content to a global CDN (content delivery network).  
-
-## [Get started](https://firebase.google.com/docs/hosting/quickstart) with Firebase Hosting 
-
+## [Get started](https://firebase.google.com/docs/hosting/quickstart) 
+ 
 Firebase Hosting gives you a fast, secure, and reliable way to host your app's static assets (HTML, CSS, JavaScript, media files, etc.) as well as to serve dynamic content and host microservices.
 
-Our production-grade hosting is backed by a global content delivery network (CDN). Hosting serves your content over SSL, by default, and can be used with your own custom domain or on your project's subdomains at no cost on web.app and firebaseapp.com. 
+Hosting serves your content over SSL, by default, and can be used with your own custom domain or on your project's subdomains at no cost on web.app and firebaseapp.com. 
 
  
 ## Step 1: Create a Firebase project  
