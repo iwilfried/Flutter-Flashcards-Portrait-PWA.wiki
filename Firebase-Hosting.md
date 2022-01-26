@@ -51,12 +51,9 @@ Firebase is an app development platform that provides integrated tools to help y
 
 ## What can you do with Firebase Hosting?   
 
-Host your single-page web apps, marketing websites, and static and dynamic assets  
+Hosting your single-page web apps, marketing websites, and static and dynamic assets  
 
-
-```  
-Benefit from Firebase Hosting's unique optimization for serving single-page web apps and static websites. Delivery of static assets (HTML, CSS, JavaScript, fonts, etc.) is powered by our SSD backend storage and a global CDN with edge locations across all major locations in the world. You can even cache your dynamic content on the global CDN. All sites hosted by Firebase also get an SSL certificate at no cost, so your content is always delivered securely.  
-```  
+> All sites hosted by Firebase also get an SSL certificate at no cost, so your content is always delivered securely.  
   
 You need **npm** (Node Package Manager) to install the Firebase CLI. 
 
