@@ -54,32 +54,7 @@ A Gmail Account will be required to sign-in to firebase. Node JS, is required to
 > Is Firebase an SDK or API?  
 Firebase is an app development platform that provides integrated tools to help you build, grow and monetize your apps. The Firebase SDK enables access to the Firebase services in an intuitive and idiomatic manner on several platforms.  
 
-[use-cases](https://firebase.google.com/docs/hosting/use-cases)  
-  
-You need npm (Node Package Manager) to install the Firebase CLI. Follow these steps:
-
-Install Node.js using nvm (the Node Version Manager).
-Installing Node.js automatically installs the npm command tools.
-
-Note: The Firebase CLI requires `Node.js v10.13.0 or later`.  
-
-Install the Firebase CLI via npm by running the following command:
-
-```
-$ npm install -g firebase-tools  
-```  
-```  
-$ firebase init hosting  
-```  
-![](https://res.cloudinary.com/iicamp/image/upload/v1643136152/Learn13_ijrp4a.png)
-
-
-This command enables the globally available firebase command.
-
-The firebase NPM package contains the Firebase SDK for client-side JavaScript, so that you can use Firebase inside your app.
-The firebase-tools NPM package contains the Firebase command-line interface, so that you can call commands like firebase deploy or use the Firebase emulator suite on your machine.
-The firebase-admin NPM package contains the Firebase SDK for Node.js on trusted environments (such as your development machine, a server you control, or Cloud Functions). This allows you to run Node.js scripts that access you Firebase project with administrative privileges.  
-
+[Hosting Use-Cases](https://firebase.google.com/docs/hosting/use-cases)  
 
 ## What can you do with Firebase Hosting?  
 
@@ -89,4 +64,26 @@ Host your single-page web apps, marketing websites, and static and dynamic asset
 
 ````Benefit from Firebase Hosting's unique optimization for serving single-page web apps and static websites. Delivery of static assets (HTML, CSS, JavaScript, fonts, etc.) is powered by our SSD backend storage and a global CDN with edge locations across all major locations in the world. You can even cache your dynamic content on the global CDN. All sites hosted by Firebase also get an SSL certificate at no cost, so your content is always delivered securely.  
 ```  
+  
+You need **npm** (Node Package Manager) to install the Firebase CLI. 
+
+> Note: The Firebase CLI requires `Node.js v10.13.0 or later`.  
+
+Install the Firebase CLI via npm by running the following command:
+
+```
+$ npm install -g firebase-tools  
+```  
+```  
+$ firebase init hosting  
+```  
+![](https://res.cloudinary.com/iicamp/image/upload/v1643136152/Learn13_ijrp4a.png)  
+
+> The `firebase-tools` NPM package contains the Firebase command-line interface, so that you can call commands like firebase deploy or use the Firebase emulator suite on your machine.
+
+> The `firebase` NPM package contains the Firebase SDK for client-side JavaScript, so that you can use Firebase inside your app.
+
+> The `firebase-admin` NPM package contains the Firebase SDK for Node.js on trusted environments (such as your development machine, a server you control, or Cloud Functions). This allows you to run Node.js scripts that access you Firebase project with administrative privileges.  
+
+
 
