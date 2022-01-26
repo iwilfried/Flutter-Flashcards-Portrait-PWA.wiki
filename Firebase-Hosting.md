@@ -49,11 +49,10 @@ Firebase is an app development platform that provides integrated tools to help y
 
 [Hosting Use-Cases](https://firebase.google.com/docs/hosting/use-cases)  
 
-## What can you do with Firebase Hosting?  
+## What can you do with Firebase Hosting?   
 
-### What is Firebase Hosting?  
+Host your single-page web apps, marketing websites, and static and dynamic assets  
 
-Host your single-page web apps, marketing websites, and static and dynamic assets
 
 ```  
 Benefit from Firebase Hosting's unique optimization for serving single-page web apps and static websites. Delivery of static assets (HTML, CSS, JavaScript, fonts, etc.) is powered by our SSD backend storage and a global CDN with edge locations across all major locations in the world. You can even cache your dynamic content on the global CDN. All sites hosted by Firebase also get an SSL certificate at no cost, so your content is always delivered securely.  
@@ -67,7 +66,8 @@ Install the Firebase CLI via npm by running the following command:
 
 ```
 $ npm install -g firebase-tools  
-```  
+``` 
+ 
 ```  
 $ firebase init hosting  
 ```  
