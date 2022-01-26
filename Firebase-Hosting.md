@@ -30,7 +30,7 @@ In the [Firebase console](https://console.firebase.google.com/), click **Add pro
 
 To create a new project, enter the desired project name.
 
-> Firebase generates a unique ID for your Firebase project based upon the name you give it. If you want to edit this project ID, you must do it now as it cannot be altered after Firebase provisions resources for your project. Visit [Understand Firebase Projects](https://firebase.google.com/docs/projects/learn-more) to learn about how Firebase uses the project ID.  
+> `Firebase generates a unique ID` for your Firebase project based upon the name you give it. If you want to edit this project ID, you must do it now as it cannot be altered after Firebase provisions resources for your project. Visit [Understand Firebase Projects](https://firebase.google.com/docs/projects/learn-more) to learn about how Firebase uses the project ID.  
 
 If prompted, review and accept the `Firebase terms`.
 
